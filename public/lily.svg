@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+  <defs>
+    <path id="petal" d="M100 100 C78 70 84 30 100 10 C116 30 122 70 100 100Z" stroke="#c4a1f0" stroke-width="1.5"/>
+    <g id="stamen"><line x1="100" y1="100" x2="100" y2="58" stroke="#9b6fd1" stroke-width="1.5"/><ellipse cx="100" cy="55" rx="3" ry="6" fill="#7e4bb8"/></g>
+  </defs>
+  <use href="#petal" fill="#f3e8ff" transform="rotate(0 100 100)"/>
+  <use href="#petal" fill="#e9d5ff" transform="rotate(60 100 100)"/>
+  <use href="#petal" fill="#f3e8ff" transform="rotate(120 100 100)"/>
+  <use href="#petal" fill="#e9d5ff" transform="rotate(180 100 100)"/>
+  <use href="#petal" fill="#f3e8ff" transform="rotate(240 100 100)"/>
+  <use href="#petal" fill="#e9d5ff" transform="rotate(300 100 100)"/>
+  <use href="#stamen" transform="rotate(-40 100 100)"/>
+  <use href="#stamen" transform="rotate(-15 100 100)"/>
+  <use href="#stamen" transform="rotate(10 100 100)"/>
+  <use href="#stamen" transform="rotate(35 100 100)"/>
+  <use href="#stamen" transform="rotate(60 100 100)"/>
+  <use href="#stamen" transform="rotate(85 100 100)"/>
+  <circle cx="100" cy="100" r="6" fill="#fde68a"/>
+</svg>
